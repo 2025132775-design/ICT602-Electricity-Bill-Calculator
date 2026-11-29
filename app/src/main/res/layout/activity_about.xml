@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About This App"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="This app estimates monthly electricity bills using block tariffs and a selected rebate. It saves your bills on this device so you can review, edit, or delete them later."
+            android:textSize="16sp" />
+
+        <ImageView
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="24dp"
+            android:contentDescription="Photo of Muhamad Asyraaf bin Azman"
+            android:scaleType="centerCrop"
+            android:src="@drawable/student_photo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="Muhamad Asyraaf bin Azman"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="Student ID: 2025132775\nICT602 – Mobile Technology and Development\nUniversiti Teknologi MARA"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="How to Use the App"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="4dp"
+            android:text="1. Choose the billing month.\n\n2. Enter your electricity usage as a whole number from 1 to 1000 kWh.\n\n3. Select a rebate from 0% to 5%.\n\n4. Tap Calculate Bill once to see the total charges and final cost. Each successful tap saves a bill.\n\n5. Tap View Bill History, then tap a bill to see its details.\n\n6. To edit a bill, tap Edit Bill, change the inputs, and tap Save Changes.\n\n7. To remove a bill, tap Delete Bill and confirm. Tap Cancel to keep it."
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Application Website"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:gravity="center_vertical"
+            android:autoLink="web"
+            android:linksClickable="true"
+            android:text="https://github.com/2025132775-design/ICT602-Electricity-Bill-Calculator"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="© 2026 Muhamad Asyraaf bin Azman. All rights reserved."
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>
