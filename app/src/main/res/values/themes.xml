@@ -1,8 +1,11 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.IndividualAssignment" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <style name="Base.Theme.IndividualAssignment" parent="Theme.Material3.DayNight">
+
+        <item name="colorPrimary">@color/bilku_teal</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/bilku_teal</item>
+        <item name="android:windowBackground">@color/bilku_canvas</item>
     </style>
 
     <style name="Theme.IndividualAssignment" parent="Base.Theme.IndividualAssignment" />

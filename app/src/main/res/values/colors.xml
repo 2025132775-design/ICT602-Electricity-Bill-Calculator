@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="bilku_teal">#00695C</color>
+    <color name="bilku_mint">#A4F4DF</color>
+    <color name="bilku_canvas">#F4F8F7</color>
+    <color name="bilku_night_canvas">#101917</color>
+    <color name="bilku_ink">#073C35</color>
 </resources>

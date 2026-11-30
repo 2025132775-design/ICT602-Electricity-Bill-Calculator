@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Individual Assignment</string>
+    <string name="app_name">BilKu</string>
     <string-array name="months">
         <item>January</item>
         <item>February</item>
