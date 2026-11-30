@@ -46,6 +46,18 @@ public class MainActivity extends AppCompatActivity {
         spinnerMonth = findViewById(R.id.spinnerMonth);
         editUnits = findViewById(R.id.editUnits);
         radioGroupRebate = findViewById(R.id.radioGroupRebate);
+        View.OnClickListener hideKeyboard = view -> {
+            android.view.inputmethod.InputMethodManager keyboard =
+                    (android.view.inputmethod.InputMethodManager)
+                            getSystemService(INPUT_METHOD_SERVICE);
+
+            keyboard.hideSoftInputFromWindow(editUnits.getWindowToken(), 0);
+            editUnits.clearFocus();
+        };
+
+        for (int i = 0; i < radioGroupRebate.getChildCount(); i++) {
+            radioGroupRebate.getChildAt(i).setOnClickListener(hideKeyboard);
+        }
         textTotalCharges = findViewById(R.id.textTotalCharges);
         textFinalCost = findViewById(R.id.textFinalCost);
 
